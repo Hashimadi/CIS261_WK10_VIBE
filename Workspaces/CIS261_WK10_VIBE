@@ -1,0 +1,59 @@
+Create a complete Python program called Student Grade Calculator
+inside my VIBE.py file.
+
+Include these three comments at the beginning:
+# Muhammad Hashim
+# CIS261
+# WK10 VIBE Coding
+
+PROGRAM PURPOSE:
+Create a program that manages student records, stores test
+scores, calculates averages and assigns letter grades.
+
+DATA REQUIREMENTS:
+- Student name as a string
+- Student ID as a string
+- Three test scores as floats
+- Calculated average as a float
+- Calculated letter grade as a string
+
+GRADING SCALE:
+A = 90 through 100
+B = 80 to below 90
+C = 70 to below 80
+D = 60 to below 70
+F = Below 60
+
+DATA STRUCTURE:
+Use a list of dictionaries with the following keys:
+name, id, test1, test2, test3, average, grade.
+
+PROGRAM MENU:
+1. Add New Student
+2. Display All Students
+3. Search by Name
+4. View Class Statistics
+5. Save and Exit
+
+PROGRAM REQUIREMENTS:
+- Allow multiple student entries.
+- Prompt for student name, ID and three test scores.
+- Automatically calculate the average and letter grade.
+- Validate test scores between 0 and 100.
+- Display all students in a formatted table.
+- Search by name using case-insensitive comparison.
+- Display a message when no matching student is found.
+- Calculate highest average, lowest average and class average.
+- Save all records to student_grades.txt.
+- Automatically load existing records when starting.
+- Use pipe-delimited file storage in this format:
+name|id|test1|test2|test3|average|grade
+- Support both typing ESC and pressing the Escape key to
+save and exit from the menu in the Codespaces terminal.
+- Use functions to organize the program.
+- Include try/except error handling for file operations.
+- Format all scores and averages to two decimal places.
+- Handle empty student lists without errors.
+- Use beginner-friendly Python code and simple comments.
+- Use only standard Python libraries.
+- Keep the entire program in one VIBE.py file.
